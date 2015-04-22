@@ -1,0 +1,3 @@
+The only requirement for adding a new company to the list is having a page explicitly describing their commitment to openness and transparency as a **core** element of the company's operation (rather than as an additional practice parallel to their main business model).
+
+* Hints: Try asking yourself: can this company be described as following the mantra "share as much as possible, charge as little as possible"? Do they describe *why* they strive for openness, not merely *how*? Do they practice several of the (applicable) example criteria described [here](https://github.com/waldyrious/awesome-open-company#what-is-an-open-company)?*
