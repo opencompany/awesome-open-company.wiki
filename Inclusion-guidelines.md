@@ -4,5 +4,5 @@ This could be an "about" page, a dedicated "openness"/"transparency" page, a "va
 
 Beyond that, the assessment is of course subjective. It can help to try answering the following questions:
 * Can this company be described as following the mantra "share as much as possible, charge as little as possible"?
-* Do they describe *why* they strive for openness, not merely *how*?
+* Do they describe *[why](http://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action)* they strive for openness, not merely *how*?
 * Do they practice several of the (applicable) example criteria described [here](..#what-is-an-open-company)?
