@@ -6,5 +6,3 @@ Beyond that, the assessment is of course subjective. It can help to try answerin
 * Can this company be described as following the mantra "share as much as possible, charge as little as possible"?
 * Do they describe *why* they strive for openness, not merely *how*?
 * Do they practice several of the (applicable) example criteria described [here](../..#what-is-an-open-company)?
-
-*Feel free to edit this wiki page or [open an issue](../../issues/new) to propose changes.*
