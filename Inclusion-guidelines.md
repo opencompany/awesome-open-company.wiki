@@ -1,4 +1,4 @@
-There's currently only one explicit requirement for adding a new company to the list, which is having a page or section on their website describing their **commitment to openness and transparency as a *core* element of the company's operation** (rather than as an additional practice parallel to their main business model).
+There's currently only one explicit requirement for adding a new company to the list, which is having a page or section on their website describing their **commitment to openness and transparency as a *[core](https://en.wikipedia.org/wiki/Open_core)* element of the company's operation** (rather than as an additional practice parallel to their main business model).
 
 This could be an "about" page, a dedicated "openness"/"transparency" page, a "values" page, or something else along those lines, and should be easily reachable -- either present in the main navigation menu, or otherwise reachable within 1-2 clicks from the home page. See the [current list](..#companies) for examples.
 
